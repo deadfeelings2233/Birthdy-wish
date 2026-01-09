@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday REEBAAA! 🖤</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#000;
+  font-family:'Segoe UI',sans-serif;
+  color:#eaeaea;
+  overflow:hidden;
+}
+
+/* Stars */
+body::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:radial-gradient(#ffffff14 1px, transparent 1px);
+  background-size:45px 45px;
+  animation:drift 40s linear infinite;
+}
+@keyframes drift{
+  from{transform:translateY(0)}
+  to{transform:translateY(-260px)}
+}
+
+/* Card */
+.card{
+  position:relative;
+  background:rgba(0,0,0,.78);
+  border-radius:26px;
+  padding:46px 32px;
+  width:90%;
+  max-width:440px;
+  text-align:center;
+  box-shadow:0 0 80px #000;
+  animation:fadeIn 2s ease;
+  z-index:2;
+}
+@keyframes fadeIn{
+  from{opacity:0;transform:scale(.9)}
+  to{opacity:1;transform:scale(1)}
+}
+
+.heart{
+  font-size:2.4rem;
+  margin-bottom:12px;
+  animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+  0%,100%{transform:scale(1);opacity:.7}
+  50%{transform:scale(1.35);opacity:1}
+}
+
+h1{
+  font-size:2.3rem;
+  letter-spacing:2px;
+  text-shadow:0 0 20px #ffffff40;
+}
+h2{
+  margin-top:8px;
+  font-size:1.3rem;
+  font-weight:400;
+  text-shadow:0 0 18px #ffffff60;
+}
+
+/* Scene blocks */
+.scene{
+  margin-top:28px;
+  font-size:1rem;
+  line-height:1.8;
+  opacity:0;
+  animation:show 1s ease forwards;
+}
+
+.scene1{animation-delay:1.5s}
+.scene2{animation-delay:4s}
+.scene3{animation-delay:7s}
+.scene4{animation-delay:10s}
+
+@keyframes show{
+  to{opacity:1}
+}
+
+.cake{
+  font-size:2rem;
+  margin-top:18px;
+}
+
+.signature{
+  margin-top:30px;
+  font-size:.9rem;
+  opacity:.75;
+  letter-spacing:1px;
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="tu.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+  <div class="heart">🖤</div>
+  <h1>Happy Birthday</h1>
+  <h2>Reeebuuu!👻</h2>
+
+  <div class="scene scene1">
+    Tum woh ho jis ki qader mai khud bhii nhii jantaa......tumharii khushii mery dil ki roneq hai😊
+  </div>
+
+  <div class="scene scene2">
+    Tell me something,<br>
+    do you even realise? 
+What is your status in my sight 😌
+  </div>
+
+  <div class="scene scene3 cake">
+    🎂
+  </div>
+
+  <div class="scene scene3">
+  Its your special day .....  Make a wish…<br>
+    (I won’t ask what it is,<br>
+    but I hope it’s something beautiful.)
+  </div>
+
+  <div class="scene scene4">
+ Bsss aik dua hai merii k......<br>
+    Ye bhoot👻 hamesha khush rahy<br>
+    Ye bss merii wish thii jo itnii achii toh nhii but i made little bit efforts for your special day .
+May god bless you with uncountable wins in your life🌙
+  </div>
+
+  <div class="signature">
+    — From Tehdada 😉
+  </div>
+</div>
+
+</body>
+</html>
